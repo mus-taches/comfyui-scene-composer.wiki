@@ -1,13 +1,11 @@
-## Nodes
-
-### Scene
+### Scene node
 
 The Scene node generates a procedural random prompt as a string. The prompt follows the following structure:
 
 | Component       | Description                                                   |
 | --------------- | ------------------------------------------------------------- |
 | **C**omposition | The layout of the scene, cameras, number of protagonists, etc |
-| **A**ctions     | Activites done by the character/protagonist(s)                |
+| **A**ctions     | Activities done by the character/protagonist(s)               |
 | **C**haracter   | Main character, focusing on body type and faces, etc          |
 | **C**lothes     | Include casual clothes, uniforms, swimsuits, underwear, etc   |
 | **E**nvironment | The setting, including background, weather, time of day, etc  |
