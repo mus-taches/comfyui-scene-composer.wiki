@@ -1,0 +1,1 @@
+**CivitAI Ressources**: [tache's profile](https://civitai.com/user/taches) – [custom nodes](https://civitai.com/models/902456/scene-composer-custom-nodes) – [workflow](https://civitai.com/models/579396/scene-composer-workflow)
